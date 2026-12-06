@@ -2449,6 +2449,8 @@ var D={};for(var p in S)D[p]=S[p];var np=out.length-last.length;D.items=out.map(
 function openQz(S0){var S=drawSet(S0);cur=S;$q("qztt").textContent=S.title;if(!$q("qz").classList.contains("on")){$q("qz").classList.add("on");layerOpen("qz");document.body.style.overflow="hidden"}begin(S.items.map(function(x,i){return i}),false)}
 function closeRaw(){try{qzSnapClr()}catch(e){}qzBusy=false;tmStop();cdStop();$q("qz").classList.remove("on");document.body.style.overflow="";fxStop();renderList();if(window.__qzTabRender)window.__qzTabRender()}
 LRAW.qz=closeRaw;
+/* 12-06 17:26 선생님: 중1 A반 정시윤 — 11/20 「Con의 종류 - when · while」 PERFECT 2번 기록 (채점 오류 보상, 한 번만) */
+(function(){var n=0;function go(){n++;try{var X=window.__CHX,st=X&&X.st&&X.st();if(!st){if(n<40)setTimeout(go,1500);return}if(String(st.nm||'').replace(/\s/g,'')!=='정시윤')return;var K='gift1206pf';if(localStorage.getItem(K))return;localStorage.setItem(K,String(Date.now()));var id='m1a-1120-15';save(id,20,20,125);save(id,20,20,123);try{var g=isUnb(id)?'unb':'perfect';window.__chQuiz&&window.__chQuiz(id,g,'Con의 종류 - when · while · during 문제 풀기')}catch(e){}try{X.toast&&X.toast('🎁 선생님이 11월 20일 Con의 종류 PERFECT 2번을 기록해 줬어요',true)}catch(e){}}catch(e){if(n<40)setTimeout(go,1500)}}setTimeout(go,4000)})();
 /* 12-02: 문제 푸는 중 앱이 튕겨도(아이폰) 다시 열면 풀던 곳부터 이어 풀기 */
 var QSK="qzRun:"+(typeof LABEL!=="undefined"?LABEL:location.pathname);
 function qzSnap(){if(round!==0||!cur)return;var D={};for(var p in cur)if(p!=="__src")D[p]=cur[p];localStorage.setItem(QSK,JSON.stringify({at:Date.now(),D:D,items:items,idx:idx,score:score,wrong:wrong,el:elapsed()}))}
