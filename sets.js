@@ -66,6 +66,11 @@ LRAW.qz=closeRaw;
  st.pt=(st.pt||0)+200;st[K]=Date.now();localStorage.setItem(K,String(Date.now()));X.sv();try{X.upd()}catch(e){}
  try{document.querySelectorAll('.ghtag').forEach(function(b){b.remove()});var sg=document.getElementById('chStage');if(sg)sg.classList.remove('ghost')}catch(e){}
  setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">💖</span>',title:(was?'다시 살아났어요! ':'')+'크라운 200개',sub:(was?'밤이라 강이 안 보여서 생긴 일이라 선생님이 다시 살려 줬어요 · ':'')+'👑 크라운 200개를 받았어요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,4000)})();
+/* 12-24 16:12 선생님: 중1 A반 정시윤 — 업데이트 때 걸려서 앱이 튕김 → 크라운 200개 + 행동력 6개 (한 번만, 이름 불러와질 때까지 기다림, 행동력은 최대 30까지) */
+(function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!st.ap||typeof st.ap.n!=='number'||!C||!C.gainFx){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;var K='gift1224ap';if(localStorage.getItem(K)||st[K])return;
+ st.pt=(st.pt||0)+200;st.ap.n=Math.min(30,st.ap.n+6);st[K]=Date.now();X.sv();localStorage.setItem(K,String(Date.now()));try{X.upd()}catch(e){}
+ try{[].forEach.call(document.querySelectorAll('.apchip'),function(c){c.innerHTML='⚡ <b>'+st.ap.n+'</b>';c.classList.toggle('low',st.ap.n<1)})}catch(e){}
+ setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">🎁</span>',title:'크라운 200개 + ⚡ 행동력 6개',sub:'업데이트 때 앱이 튕겨서 선생님이 드려요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,4000)})();
 /* 12-02: 문제 푸는 중 앱이 튕겨도(아이폰) 다시 열면 풀던 곳부터 이어 풀기 */
 var QSK="qzRun:"+(typeof LABEL!=="undefined"?LABEL:location.pathname);
 function qzSnap(){if(round!==0||!cur)return;var D={};for(var p in cur)if(p!=="__src")D[p]=cur[p];localStorage.setItem(QSK,JSON.stringify({at:Date.now(),D:D,items:items,idx:idx,score:score,wrong:wrong,el:elapsed()}))}
