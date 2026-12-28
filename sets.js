@@ -68,6 +68,10 @@ LRAW.qz=closeRaw;
  st.pt=(st.pt||0)+200;st[K]=Date.now();localStorage.setItem(K,String(Date.now()));X.sv();try{X.upd()}catch(e){}
  try{document.querySelectorAll('.ghtag').forEach(function(b){b.remove()});var sg=document.getElementById('chStage');if(sg)sg.classList.remove('ghost')}catch(e){}
  setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">💖</span>',title:(was?'다시 살아났어요! ':'')+'크라운 200개',sub:(was?'밤이라 강이 안 보여서 생긴 일이라 선생님이 다시 살려 줬어요 · ':'')+'👑 크라운 200개를 받았어요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,4000)})();
+/* 12-28 23:28 선생님: 중1 A반 정시윤 — 크라운 200개 더 (한 번만, 이름 불러와질 때까지 기다림) */
+(function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!C||!C.gainFx){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;var K='gift1228b2';if(localStorage.getItem(K)||st[K])return;
+ st.pt=(st.pt||0)+200;st[K]=Date.now();X.sv();localStorage.setItem(K,String(Date.now()));try{X.upd()}catch(e){}
+ setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">🎁</span>',title:'크라운 200개',sub:'버그를 찾아 줘서 고마워요! · 👑 크라운 200개를 더 받았어요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,9000)})();
 /* 12-28 22:16 선생님: 중1 A반 정시윤 — 물에 빠질 때 나가면 안 죽는 버그를 찾아 줌 → 크라운 400개 (한 번만, 이름 불러와질 때까지 기다림) */
 (function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!C||!C.gainFx){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;var K='gift1228bug';if(localStorage.getItem(K)||st[K])return;
  st.pt=(st.pt||0)+400;st[K]=Date.now();X.sv();localStorage.setItem(K,String(Date.now()));try{X.upd()}catch(e){}
