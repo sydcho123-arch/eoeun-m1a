@@ -89,6 +89,10 @@ LRAW.qz=closeRaw;
     if(!(C.itemCount('dwfang')>0)&&JSON.stringify([q.eq||0,(q.arch||{}).eq||0]).indexOf('dwfang')<0)C.mustGet('dwfang',1);X.sv();try{C.sfx('victory')}catch(e){}
     C.gainFx({kind:'quest',head:'🏆 다이어 울프 사냥 성공!',icon:C.itemIcon('dwfang','🐺',92),title:'다이어 울프의 송곳니',sub:'강화의 물약(100%) 1 · 하급 물약 2 · 늑대 재료 25개'+(left?' (창고가 가득 차서 못 넣은 것은 단비 할아버지께 받아요)':'를 창고에 넣었어요'),to:'.vgscr.on .vghud'})}catch(e){console.error(e)}},500)}
  }catch(e){}},700)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,1200)})();
+/* 12-29 20:46 선생님: 중1 A반 정시윤 — 다이어 울프 오류 보상 더: 크라운 400개 + 스킬 포인트 2개 (한 번만, 이름 불러와질 때까지 기다림) */
+(function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!C||!C.gainFx){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;var K='gift1229s2';if(localStorage.getItem(K)||st[K])return;
+ st.pt=(st.pt||0)+400;st.skb=(st.skb||0)+2;st[K]=Date.now();X.sv();localStorage.setItem(K,String(Date.now()));try{X.upd()}catch(e){}
+ setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">🎁</span>',title:'크라운 400개 · 스킬 포인트 2개',sub:'불편하게 해서 정말 미안해요 · 👑 크라운 400개와 🌳 스킬 포인트 2개를 더 받았어요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,13000)})();
 /* 12-29 17:38 선생님: 중1 A반 정시윤 — 다이어 울프 오류 보상 크라운 400개 (한 번만, 이름 불러와질 때까지 기다림) */
 (function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!C||!C.gainFx){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;var K='gift1229c4';if(localStorage.getItem(K)||st[K])return;
  st.pt=(st.pt||0)+400;st[K]=Date.now();X.sv();localStorage.setItem(K,String(Date.now()));try{X.upd()}catch(e){}
