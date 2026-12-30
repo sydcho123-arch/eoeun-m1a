@@ -68,6 +68,16 @@ LRAW.qz=closeRaw;
  st.pt=(st.pt||0)+200;st[K]=Date.now();localStorage.setItem(K,String(Date.now()));X.sv();try{X.upd()}catch(e){}
  try{document.querySelectorAll('.ghtag').forEach(function(b){b.remove()});var sg=document.getElementById('chStage');if(sg)sg.classList.remove('ghost')}catch(e){}
  setTimeout(function(){try{C.gainFx({head:'🎁 선생님 선물',icon:'<span style="font-size:90px">💖</span>',title:(was?'다시 살아났어요! ':'')+'크라운 200개',sub:(was?'밤이라 강이 안 보여서 생긴 일이라 선생님이 다시 살려 줬어요 · ':'')+'👑 크라운 200개를 받았어요'})}catch(e){}},600)}catch(e){if(n<80)setTimeout(go,1500)}}setTimeout(go,4000)})();
+/* 12-30 17:28 선생님: 중1 A반 정시윤 — 축제 2일째 광장에서 못 나감 → 3일째 아침으로 넘김. 광장에 들어가면 바로 병사 얘기 → 마을로 (한 번만, 이름 불러와질 때까지 기다림) */
+(function(){var n=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!st.vg||!C||!C.fest||!C.fest.t||!C.fest.hour||!C.gainFx){if(n<200)setTimeout(go,500);return}if(nm!=='정시윤')return;
+var K='gift1230out',q=st.vg;
+ if(!st[K]&&!localStorage.getItem(K)){if(!q.pzIn||q.stRumor||q.uIn||q.u5done||!q.pz||q.pz.d0==null)return;
+  if(document.querySelector('.vgdlg.on')||window.__storyOn){if(n<600)setTimeout(go,500);return}
+  var s=q.pz,now=Date.now();['balc','cr1','cr2','lant','zz1','zz2'].forEach(function(k){if(!s[k])s[k]=now});s.cr2h=1;s.lantH=1;C.fest.t.fday();if(!(s.fdn>=2)){s.fdn=2;C.fest.hour(31)}if(!document.querySelector('.vgscr.on'))q.last=null;st[K]=now;X.sv();localStorage.setItem(K,String(now));
+  if(!document.querySelector('.vgscr.on'))try{X.toast('🎪 축제 3일째 아침! 「마을로 가기」를 누르면 이야기가 이어져요',true)}catch(e){}}
+ /* 병사 얘기를 들을 때까지: 게임 화면에서 6초 동안 아무 일도 없으면 병사 얘기를 시작 */
+ if(q.stRumor||!q.pzIn||q.uIn)return;var w=0,iv=setInterval(function(){try{q=X.st().vg;if(q.stRumor){clearInterval(iv);return}var m=document.querySelector('#vgf.on,#vgv.on');if(!m||document.querySelector('.vgdlg.on')||window.__storyOn||window.__rmOn||(window.__bst&&window.__bst())){w=0;return}if(++w>=6){w=0;C.fest.t.rumor()}}catch(e){}},1000);
+ }catch(e){console.error(e);if(n<200)setTimeout(go,500)}}setTimeout(go,900)})();
 /* 12-29 17:18 선생님: 중1 A반 정시윤 — 다이어 울프를 이겼는데 앱이 꺼져 진 것으로 처리됨 → 이긴 것으로 기록 · 유령이면 무료 부활 · 「마을로 가기」를 누르면 싸운 자리(숲 1-4)에서 보상 → 다이어 울프 마지막 장면 (한 번만, 이름 불러와질 때까지 기다림)
    dw29: 1 = 자리에 가면 보상(보상과 함께 장면이 켜짐) · 3 = 끝. 보상 전에 꺼도 다음에 받음 */
 (function(){var n=0,busy=0;function go(){n++;try{var X=window.__CHX,C=window.CH,st=X&&X.st&&X.st();var nm=st?String(st.nm||'').replace(/\s/g,''):'';if(!st||!nm||!st.ch||!st.vg||!C||!C.stats||!C.gainFx||!C.ITEMDB||!C.ITEMDB.dwfang){if(n<80)setTimeout(go,1500);return}if(nm!=='정시윤')return;
